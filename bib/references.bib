@@ -1,14 +1,135 @@
-@article{Beck2016Visual,
-  abstract = {Bibiographic data such as collections of scientific articles and citation networks have been studied extensively in information visualization and visual analytics research. Powerful systems have been built to support various types of bibliographic analysis, but they require some training and cannot be used to disseminate the insights gained. In contrast, we focused on developing a more accessible visual analytics system, called SurVis, that is ready to disseminate a carefully surveyed literature collection. The authors of a survey may use our Web-based system to structure and analyze their literature database. Later, readers of the survey can obtain an overview, quickly retrieve specific publications, and reproduce or extend the original bibliographic analysis. Our system employs a set of selectors that enable users to filter and browse the literature collection as well as to control interactive visualizations. The versatile selector concept includes selectors for textual search, filtering by keywords and meta-information, selection and clustering of similar publications, and following citation links. Agreement to the selector is represented by word-sized sparkline visualizations seamlessly integrated into the user interface. Based on an analysis of the analytical reasoning process, we derived requirements for the system. We developed the system in a formative way involving other researchers writing literature surveys. A questionnaire study with 14 visual analytics experts confirms that SurVis meets the initially formulated requirements.},
-  author = {Beck, Fabian and Koch, Sebastian and Weiskopf, Daniel},
-  doi = {10.1109/TVCG.2015.2467757},
-  journal = {IEEE Transactions on Visualization and Computer Graphics},
-  keywords = {type:system, visual_analytics, sparklines, information_retrieval, clustering, literature_browser},
-  number = {01},
+% COMP4037 CW3 literature collection for SurVis
+
+@inproceedings{xie2026awesomelit,
+  author    = {Xie, Zhengwei and Guo, Yuhan and Xu, Kai},
+  title     = {{AwesomeLit}: Towards Hypothesis Generation with Agent-Supported Literature Research},
+  booktitle = {EuroVis 2026 Short Papers},
+  year      = {2026},
+  publisher = {Eurographics Association},
+  doi       = {10.48550/arXiv.2603.22648},
+  url       = {https://arxiv.org/abs/2603.22648},
+  series    = {EuroVis2026},
+  keywords  = {era:llm, automation:hitl, transparency:steerable, domain:litreview, eval:userstudy},
+  abstract  = {AwesomeLit introduces a transparent, user-steerable agentic workflow for literature research, combining a query exploring tree, a semantic similarity view, and per-step inspector panels to support hypothesis generation by junior researchers.}
+}
+
+@misc{shan2026notebookrag,
+  author    = {Shan, Yi and He, Yixuan and Shao, Zekai and Xu, Kai},
+  title     = {{NotebookRAG}: Retrieving Multiple Notebooks to Augment the Generation of {EDA} Notebooks for Crowd-Wisdom},
+  year      = {2026},
+  eprint    = {2602.17215},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  doi       = {10.48550/arXiv.2602.17215},
+  url       = {https://arxiv.org/abs/2602.17215},
+  keywords  = {era:llm, automation:hitl, transparency:partial, domain:eda, eval:userstudy},
+  abstract  = {NotebookRAG is a retrieval-augmented method that extracts executable components from existing analysis notebooks and uses them to generate higher-quality EDA notebooks tailored to user intent, evaluated through a within-subject study with 24 data analysts.}
+}
+
+@inproceedings{an2024vitality2,
+  author    = {An, Hongye and Narechania, Arpit and Wall, Emily and Xu, Kai},
+  title     = {{vitaLITy 2}: Reviewing Academic Literature Using Large Language Models},
+  booktitle = {NLVIZ Workshop, IEEE VIS 2024},
+  year      = {2024},
+  eprint    = {2408.13450},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  doi       = {10.48550/arXiv.2408.13450},
+  url       = {https://arxiv.org/abs/2408.13450},
+  keywords  = {era:llm, automation:interactive_assistant, transparency:partial, domain:litreview, eval:casestudy},
+  abstract  = {vitaLITy 2 is an LLM-augmented visual analytics system for academic literature exploration, leveraging LLM-based embeddings and interactive UMAP projection to support researchers in reviewing literature, while maintaining a user-controlled exploration workflow.}
+}
+
+@misc{nam2025dsstar,
+  author    = {Nam, Jaehyun and Yoon, Jinsung and Chen, Jiefeng and Sinha, Raj and Shin, Jinwoo and Pfister, Tomas},
+  title     = {{DS-STAR}: Data Science Agent for Solving Diverse Tasks across Heterogeneous Formats and Open-Ended Queries},
+  year      = {2025},
+  eprint    = {2509.21825},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  doi       = {10.48550/arXiv.2509.21825},
+  url       = {https://arxiv.org/abs/2509.21825},
+  keywords  = {era:llm, automation:autonomous, transparency:blackbox, domain:eda, eval:benchmark},
+  abstract  = {DS-STAR is a fully autonomous data science agent that combines automatic file analysis, an LLM-based verifier, and iterative sequential planning to handle heterogeneous data formats and open-ended queries, achieving SOTA on DABStep, KramaBench, and DA-Code.}
+}
+
+@inproceedings{reddy2025towards,
+  author    = {Reddy, Chandan K. and Shojaee, Parshin},
+  title     = {Towards Scientific Discovery with Generative {AI}: Progress, Opportunities, and Challenges},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {39},
+  number    = {27},
+  pages     = {28601--28609},
+  year      = {2025},
+  doi       = {10.1609/aaai.v39i27.35084},
+  keywords  = {survey, era:llm, domain:discovery, eval:mixed},
+  abstract  = {A survey of generative AI for scientific discovery covering hypothesis generation, experimental design, data analysis, and synthesis tasks, identifying open challenges in trust, evaluation, and human oversight.}
+}
+
+@inproceedings{barel2020atena,
+  author    = {Bar El, Ori and Milo, Tova and Somech, Amit},
+  title     = {Automatically Generating Data Exploration Sessions Using Deep Reinforcement Learning},
+  booktitle = {Proceedings of the 2020 ACM SIGMOD International Conference on Management of Data},
+  pages     = {1527--1537},
+  year      = {2020},
+  publisher = {ACM},
+  doi       = {10.1145/3318464.3389779},
+  keywords  = {era:prellm, automation:autonomous, transparency:blackbox, domain:eda, eval:benchmark},
+  abstract  = {ATENA uses deep reinforcement learning to autonomously generate end-to-end EDA sessions on tabular datasets, trained with a reward function balancing diversity, coverage, and interestingness.}
+}
+
+@inproceedings{yan2020autosuggest,
+  author    = {Yan, Cong and He, Yeye},
+  title     = {{Auto-Suggest}: Learning-to-Recommend Data Preparation Steps Using Data Science Notebooks},
+  booktitle = {Proceedings of the 2020 ACM SIGMOD International Conference on Management of Data},
+  pages     = {1539--1554},
+  year      = {2020},
+  publisher = {ACM},
+  doi       = {10.1145/3318464.3389738},
+  keywords  = {era:prellm, automation:interactive_assistant, transparency:blackbox, domain:eda, eval:benchmark},
+  abstract  = {Auto-Suggest learns from over 4 million public Jupyter notebooks to recommend data preparation steps as users work, supporting an interactive-assistant paradigm without LLMs.}
+}
+
+@article{zhao2024leva,
+  author    = {Zhao, Yuheng and Zhang, Yixing and Zhang, Yu and Zhao, Xinyi and Wang, Junjie and Shao, Zhaowei and Turkay, Cagatay and Chen, Siming},
+  title     = {{LEVA}: Using Large Language Models to Enhance Visual Analytics},
+  journal   = {IEEE Transactions on Visualization and Computer Graphics},
+  volume    = {31},
+  number    = {3},
+  pages     = {1830--1847},
+  year      = {2025},
+  note      = {Early access 2024},
   publisher = {IEEE},
-  volume = {22},
-  series = {TVCG},
-  title = {Visual Analysis and Dissemination of Scientific Literature Collections with {SurVis}},
-  url = {http://www.visus.uni-stuttgart.de/uploads/tx_vispublications/vast15-survis.pdf},
-  year = {2016}
+  doi       = {10.1109/TVCG.2024.3368060},
+  keywords  = {era:llm, automation:interactive_assistant, transparency:blackbox, domain:va, eval:userstudy},
+  abstract  = {LEVA augments existing visual analytics systems with LLM-powered recommendations across onboarding, exploration, and summarization stages, evaluated through case studies and a user study.}
+}
+
+@inproceedings{xie2024waitgpt,
+  author    = {Xie, Liwenhan and Zheng, Chengbo and Xia, Haijun and Qu, Huamin and Chen, Zhu-Tian},
+  title     = {{WaitGPT}: Monitoring and Steering Conversational {LLM} Agent in Data Analysis with On-the-Fly Code Visualization},
+  booktitle = {Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology (UIST '24)},
+  articleno = {119},
+  numpages  = {14},
+  year      = {2024},
+  publisher = {ACM},
+  doi       = {10.1145/3654777.3676374},
+  keywords  = {era:llm, automation:hitl, transparency:steerable, domain:eda, eval:userstudy},
+  abstract  = {WaitGPT visualizes each LLM-generated code block as an inspectable DAG of data transformations, enabling users to verify, edit, or roll back intermediate steps before execution, evaluated with a user study of eight analysts.}
+}
+
+@article{zhao2024lightva,
+  author    = {Zhao, Yuheng and Wang, Junjie and Xiang, Linfeng and Zhang, Xinyu and Guo, Zhe and Turkay, Cagatay and Zhang, Yu and Chen, Siming},
+  title     = {{LightVA}: Lightweight Visual Analytics with {LLM} Agent-Based Task Planning and Execution},
+  journal   = {IEEE Transactions on Visualization and Computer Graphics},
+  volume    = {31},
+  number    = {9},
+  year      = {2025},
+  note      = {Early access November 2024},
+  publisher = {IEEE},
+  doi       = {10.1109/TVCG.2024.3496112},
+  eprint    = {2411.05651},
+  archivePrefix = {arXiv},
+  keywords  = {era:llm, automation:hitl, transparency:partial, domain:va, eval:casestudy},
+  abstract  = {LightVA decomposes visual analytics into a planner/executor/controller architecture powered by an LLM agent, surfacing the task flow as an interactive diagram for user oversight.}
 }
